@@ -16171,5 +16171,105 @@
     ],
     "jpg": "/img/web-mbb-longwood/rpp-longwood-1-of-1-1600.jpg",
     "full": "/img/web-mbb-longwood/rpp-longwood-1-of-1-2400.webp"
+  },
+  "/graduation/hunter_grad (21 of 21).jpg": {
+    "src": "/graduation/hunter_grad (21 of 21).jpg",
+    "width": 5864,
+    "height": 3909,
+    "webp": [
+      {
+        "w": 480,
+        "src": "/img/graduation/hunter-grad-21-of-21-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/graduation/hunter-grad-21-of-21-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/graduation/hunter-grad-21-of-21-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/graduation/hunter-grad-21-of-21-2400.webp"
+      }
+    ],
+    "jpg": "/img/graduation/hunter-grad-21-of-21-1600.jpg",
+    "full": "/img/graduation/hunter-grad-21-of-21-2400.webp"
+  },
+  "/graduation/hunter_grad (1 of 21).jpg": {
+    "src": "/graduation/hunter_grad (1 of 21).jpg",
+    "width": 3804,
+    "height": 5706,
+    "webp": [
+      {
+        "w": 480,
+        "src": "/img/graduation/hunter-grad-1-of-21-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/graduation/hunter-grad-1-of-21-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/graduation/hunter-grad-1-of-21-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/graduation/hunter-grad-1-of-21-2400.webp"
+      }
+    ],
+    "jpg": "/img/graduation/hunter-grad-1-of-21-1600.jpg",
+    "full": "/img/graduation/hunter-grad-1-of-21-2400.webp"
+  },
+  "/graduation/hunter_grad (6 of 21).jpg": {
+    "src": "/graduation/hunter_grad (6 of 21).jpg",
+    "width": 3715,
+    "height": 5573,
+    "webp": [
+      {
+        "w": 480,
+        "src": "/img/graduation/hunter-grad-6-of-21-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/graduation/hunter-grad-6-of-21-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/graduation/hunter-grad-6-of-21-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/graduation/hunter-grad-6-of-21-2400.webp"
+      }
+    ],
+    "jpg": "/img/graduation/hunter-grad-6-of-21-1600.jpg",
+    "full": "/img/graduation/hunter-grad-6-of-21-2400.webp"
+  },
+  "/graduation/hunter_grad (9 of 21).jpg": {
+    "src": "/graduation/hunter_grad (9 of 21).jpg",
+    "width": 3988,
+    "height": 5982,
+    "webp": [
+      {
+        "w": 480,
+        "src": "/img/graduation/hunter-grad-9-of-21-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/graduation/hunter-grad-9-of-21-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/graduation/hunter-grad-9-of-21-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/graduation/hunter-grad-9-of-21-2400.webp"
+      }
+    ],
+    "jpg": "/img/graduation/hunter-grad-9-of-21-1600.jpg",
+    "full": "/img/graduation/hunter-grad-9-of-21-2400.webp"
   }
 }
