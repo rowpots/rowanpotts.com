@@ -40,6 +40,7 @@
 .r_item img[src*="football-reedit-5"] { object-position: center 25%; }
 .r_item img[src*="dthp-15"] { object-position: center 68%; }
 .r_item img[src*="rpp-longwood-2-of-35"] { object-position: center 30%; }
+.r_item img[src*="mbbgs-28-of-30"] { object-position: center 12%; }
 
 .g_group + .g_group { margin-top: clamp(40px, 5vw, 72px); }
 
